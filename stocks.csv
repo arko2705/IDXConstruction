@@ -1,0 +1,44 @@
+Stock,Price,MarketCap,PE,Volatility,Sector,Country,FreeFloat
+AAPL,150,2500000,25,0.25,Technology,USA,0.85
+MSFT,300,2200000,30,0.20,Technology,USA,0.90
+GOOGL,2800,1800000,28,0.22,Technology,USA,0.88
+AMZN,3300,1600000,35,0.30,Consumer Discretionary,USA,0.92
+TSLA,250,800000,40,0.45,Consumer Discretionary,USA,0.80
+NVDA,450,1200000,45,0.35,Technology,USA,0.87
+JPM,120,400000,12,0.18,Financials,USA,0.95
+BAC,35,250000,10,0.20,Financials,USA,0.93
+WFC,45,200000,11,0.19,Financials,USA,0.94
+JNJ,170,400000,18,0.15,Health Care,USA,0.96
+PFE,40,200000,15,0.22,Health Care,USA,0.91
+UNH,500,500000,20,0.17,Health Care,USA,0.89
+V,220,500000,25,0.16,Financials,USA,0.92
+MA,350,400000,30,0.18,Financials,USA,0.90
+HD,300,300000,22,0.20,Consumer Discretionary,USA,0.88
+MCD,250,200000,25,0.15,Consumer Discretionary,USA,0.95
+KO,55,250000,20,0.12,Consumer Staples,USA,0.97
+PG,140,300000,22,0.14,Consumer Staples,USA,0.96
+NKE,100,150000,25,0.25,Consumer Discretionary,USA,0.85
+DIS,90,150000,18,0.28,Communication Services,USA,0.87
+VZ,40,200000,12,0.16,Communication Services,USA,0.94
+T,20,150000,10,0.18,Communication Services,USA,0.92
+XOM,110,400000,14,0.22,Energy,USA,0.96
+CVX,150,300000,15,0.24,Energy,USA,0.95
+BA,200,100000,20,0.35,Industrials,USA,0.80
+CAT,200,100000,18,0.28,Industrials,USA,0.88
+MMM,100,50000,15,0.20,Industrials,USA,0.90
+GS,300,100000,12,0.30,Financials,USA,0.85
+MS,80,50000,11,0.32,Financials,USA,0.87
+TSM,100,500000,20,0.25,Technology,Taiwan,0.85
+ASML,600,250000,35,0.30,Technology,Netherlands,0.88
+NVO,100,200000,25,0.20,Health Care,Denmark,0.92
+SHEL,60,300000,12,0.18,Energy,UK,0.94
+BP,30,150000,10,0.20,Energy,UK,0.93
+HSBC,35,150000,8,0.22,Financials,UK,0.91
+ULVR,45,150000,20,0.15,Consumer Staples,UK,0.96
+BHP,50,200000,15,0.25,Materials,Australia,0.90
+RIO,80,150000,12,0.28,Materials,UK,0.89
+NOVO,120,150000,22,0.18,Health Care,Denmark,0.91
+LVMH,800,300000,25,0.20,Consumer Discretionary,France,0.85
+SAP,120,150000,20,0.22,Technology,Germany,0.88
+BABA,80,300000,15,0.35,Consumer Discretionary,China,0.75
+TCEHY,50,400000,18,0.30,Financials,China,0.80

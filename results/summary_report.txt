@@ -1,0 +1,19 @@
+Backtest Summary Report
+==================================================
+Generated: 2026-04-09 00:48:20
+
+Index Performance:
+  Start Value: 1000.00
+  End Value: 997.12
+  Total Return: -0.29%
+  Number of Periods: 13
+
+Top 3 Sectors:
+  1. Technology: 41.21%
+  2. Consumer Discretionary: 19.60%
+  3. Financials: 13.72%
+
+Top 3 Countries:
+  1. USA: 81.86%
+  2. UK: 5.22%
+  3. China: 3.35%
